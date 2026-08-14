@@ -1,0 +1,1 @@
+Welcome to the Mouse Trip wiki! This should eventually be populated by pages created in our project management website.
