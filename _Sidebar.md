@@ -6,5 +6,6 @@
 - [[FAQ]]
 - [[Home]]
 - [[Level-Design]]
+  - [[Origami-Levels]]
 - [[Meeting-8-20-2026]]
 - [[Puzzle-Elements]]
