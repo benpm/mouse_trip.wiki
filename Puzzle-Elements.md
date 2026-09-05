@@ -8,7 +8,7 @@
 
 * [ ]
 
-  [Gravity wells](https://docs.unity3d.com/560/Documentation/Manual/class-PointEffector2D.html) can be triggered to reverse their force #
+  [Gravity wells](https://docs.unity3d.com/560/Documentation/Manual/class-PointEffector2D.html) can be triggered to reverse their force
 
 * [ ]
 
