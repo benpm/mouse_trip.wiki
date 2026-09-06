@@ -2,7 +2,7 @@ Think about: How are level elements shown visually? How can puzzle elements be c
 
 # **Level Types**
 
-* **Origami** - multiple connected 2D levels which are flat surfaces
+* [Origami Levels](/game/projects/f9b3b3fe-672e-4f4a-a4a0-bb06d061f5a3/pages/778e3592-2f63-40c9-864f-baef0133b43d) - multiple connected 2D levels which are flat surfaces
 
 * **Manifold** - the 2D level is stretched onto the surface of a 3D object
 
