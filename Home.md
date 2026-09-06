@@ -1,1 +1,6 @@
-Welcome to the Mouse Trip wiki! This should eventually be populated by pages created in our project management website.
+This is the home page for the Mouse Trip wiki! Some important pages:
+
+- [Design Document](Design-Document)
+- [FAQ](FAQ)
+
+This should be synced with [`newplane`](https://plane.mousetrip.online/game/), our custom project management tool.
