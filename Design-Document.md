@@ -1,4 +1,5 @@
-# Demo
+# Design Document
+This doc is scoped to the *first demo*, set to release in private in early October, 2026.
 
 We will finish the first demo of the game by Aug 30, 2026. We will use this demo as a recruitment tool to add more artists, designers, and gameplay programmers to the team!
 
