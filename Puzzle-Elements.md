@@ -4,7 +4,7 @@
 
 * [ ]
 
-  Blocks can be triggered to disappear [[
+  Blocks can be triggered to disappear
 
 * [ ]
 
