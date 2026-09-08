@@ -1,6 +1,4 @@
-* [ ]
-
-  Buttons triggered by standing on them can do many thing
+Buttons triggered by standing on them can do many thing
 
 * [ ]
 
@@ -25,5 +23,3 @@
 * [ ]
 
   [Moving platforms](https://docs.unity3d.com/560/Documentation/Manual/class-PlatformEffector2D.html)
-
-* [ ]
