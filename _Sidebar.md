@@ -17,6 +17,4 @@
 - [[Meeting-8-20-2026-2]]
 - [[Meeting-Notes]]
 - [[Puzzle-Elements]]
-- [[Untitled]]
-- [[Untitled-2]]
-  - [[sub-page]]
+  - [[Puzzle-Elements-Subpage]]
