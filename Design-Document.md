@@ -1,5 +1,6 @@
 # Design Document
-This doc is scoped to the *first demo*, set to release in private in early October, 2026.
+
+This doc is scoped to the _first demo_, set to release in private in early October, 2026.
 
 We will finish the first demo of the game by Aug 30, 2026. We will use this demo as a recruitment tool to add more artists, designers, and gameplay programmers to the team!
 
@@ -79,7 +80,7 @@ Due to your success navigating mazes, you have been selected as the first rodent
 
 # **Gameplay** {#gameplay}
 
-* []()
+*
 
 # **Look & Feel** {#look-&-feel}
 
