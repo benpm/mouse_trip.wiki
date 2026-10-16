@@ -80,7 +80,19 @@ Due to your success navigating mazes, you have been selected as the first rodent
 
 # **Gameplay** {#gameplay}
 
-*
+* Alyssa suggested core gameplay mechanics:
+
+  * Run and Jump
+
+  * Hit with needle (to activate levers, break things, push things, etc)
+
+  * Contextual Level Button
+
+    * Essentially a button that interacts with the level in a way specific to it. Some levels it may flip a certain part, others rotate, etc
+
+  * Contextual Ability Button
+
+    * Depending on the scope of the game, giving our mouse an ability that changes each stage/based on certain circumstances for the mouse akin to a powerup may help add depth to the level design
 
 # **Look & Feel** {#look-&-feel}
 
