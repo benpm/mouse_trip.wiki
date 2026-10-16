@@ -94,6 +94,8 @@ Due to your success navigating mazes, you have been selected as the first rodent
 
     * Depending on the scope of the game, giving our mouse an ability that changes each stage/based on certain circumstances for the mouse akin to a powerup may help add depth to the level design
 
+      * Maybe the mouse can get a simple projectile or additional movement option to use in certain levels, or maybe instead of just the needle the mouse can
+
 # **Look & Feel** {#look-&-feel}
 
 * The aesthetic: somewhat cartoonish, simple shading, smooth animations, but with enough character to be interesting
