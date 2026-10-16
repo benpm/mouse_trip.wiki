@@ -12,6 +12,8 @@
 
 * Is this really about the cheese?
 
+- Cat and mouse game dynamic with Narrator
+
 ## Questions the player wants answered
 
 *
